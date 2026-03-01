@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Gaming Hub Ultra</title>
+<style>
+body {margin:0;font-family:Arial,sans-serif;background:#0d0d0d;color:white;overflow-x:hidden;}
+header{background:linear-gradient(90deg,#00ffcc,#0066ff);padding:30px;text-align:center;}
+header h1{font-size:44px;text-shadow:0 0 15px #00ffcc;}
+nav{background:#111;padding:15px;text-align:center;position:relative;}
+nav button{background:none;border:none;color:white;margin:0 12px;font-size:17px;cursor:pointer;font-weight:bold;transition: all 0.3s;padding:5px 10px;}
+nav button:hover{color:#00ffcc;}
+nav button.glow{animation: pulse 1.5s infinite;}
+@keyframes pulse{0%{text-shadow:0 0 5px #00ffcc;}50%{text-shadow:0 0 25px #00ffcc;}100%{text-shadow:0 0 5px #00ffcc;}}
+.tab{display:none;padding:40px 15px;text-align:center;}
+.active{display:block;}
+.card{background:#1a1a1a;padding:20px;margin:20px auto;max-width:380px;border-radius:15px;box-shadow:0 0 18px rgba(0,255,200,0.4);transition: transform 0.3s, box-shadow 0.3s;}
+.card:hover{transform:scale(1.05);box-shadow:0 0 35px rgba(0,255,200,0.7);}
+h2{color:#00ffcc;text-shadow:0 0 10px #00ffcc;}
+button.linkbtn, .linkbtn{padding:10px 18px;margin:5px;background:#00ffcc;border:none;border-radius:8px;font-weight:bold;cursor:pointer;transition:all 0.3s;}
+button.linkbtn:hover, .linkbtn:hover{background:#00ccaa;}
+img.game-img{max-width:100%;border-radius:10px;margin:10px 0;}
+.arrow{font-size:26px;color:#00ffcc;position:absolute;top:60px;left:78%;animation: blink 1s infinite;text-shadow:0 0 10px #00ffcc;}
+@keyframes blink{0%,50%,100%{opacity:1;}25%,75%{opacity:0;}}
+.highlight{font-size:19px;color:#00ffcc;font-weight:bold;text-shadow:0 0 10px #00ffcc;}
+.scroll-container{display:flex;overflow-x:auto;padding:15px 0;gap:15px;}
+.scroll-container::-webkit-scrollbar{height:8px;}
+.scroll-container::-webkit-scrollbar-thumb{background:#00ffcc;border-radius:4px;}
+@keyframes bgmove{0%{background-position:0 0;}100%{background-position:200px 200px;}}
+body::before{content:"";position:fixed;top:0;left:0;width:100%;height:100%;background:radial-gradient(circle,#00ffcc33,#0066ff11);z-index:-1;animation:bgmove 30s linear infinite;}
+table td{width:60px;height:60px;text-align:center;font-size:36px;border:1px solid #00ffcc;cursor:pointer;}
+table td:hover{background:rgba(0,255,200,0.2);}
+input, select {border-radius:5px; padding:5px; margin:5px;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🎮 ULTIMATE GAMING HUB ULTRA</h1>
+<p>News • Games • Roblox News • Website Games • Multiplayer Bot Games • Community • Donate Robux</p>
+</header>
+
+<p class="highlight" style="text-align:center; margin:15px 0;">🙏 Please visit, I need this, I am kinda Robuxless</p>
+<div class="arrow">⬇️</div>
+
+<nav>
+<button onclick="openTab('news')">News</button>
+<button onclick="openTab('games')">Games</button>
+<button onclick="openTab('robloxnews')">Roblox News</button>
+<button onclick="openTab('websitegames')">Website Games</button>
+<button onclick="openTab('multiplayergames')">Bot Games</button>
+<button onclick="openTab('group')">My Group</button>
+<button onclick="openTab('discord')">Discord</button>
+<button class="glow" onclick="openTab('donaterobux')">Donate Robux</button>
+</nav>
+
+<!-- NEWS -->
+<div id="news" class="tab active">
+<h2>🔥 Gaming News</h2>
+<div class="scroll-container">
+<div class="card"><h3>Brawl Stars Update</h3><img class="game-img" src="https://upload.wikimedia.org/wikipedia/en/7/73/Brawl_Stars_cover_art.jpg"><p>New season, Mythic Brawler, skins, and more!</p></div>
+<div class="card"><h3>Poppy Playtime Chapter Teaser</h3><img class="game-img" src="https://store.steampowered.com/app/1721470/Poppy_Playtime/"><p>Next chapter expands the factory with smarter AI enemies.</p></div>
+<div class="card"><h3>Online Games</h3><img class="game-img" src="https://upload.wikimedia.org/wikipedia/en/1/13/Agar.io_screenshot.png"><p>Browser games like Agar.io, Slither.io, and Krunker.io.</p></div>
+</div>
+</div>
+
+<!-- GAMES -->
+<div id="games" class="tab">
+<h2>🎮 Popular Games Gallery</h2>
+<div class="scroll-container">
+<div class="card"><h3>Roblox</h3><img class="game-img" src="https://upload.wikimedia.org/wikipedia/commons/3/33/Roblox_Logo_2023.png"><p>User-generated 3D worlds and experiences.</p><a href="https://www.roblox.com" target="_blank"><button class="linkbtn">Official Site</button></a></div>
+<div class="card"><h3>Minecraft</h3><img class="game-img" src="https://upload.wikimedia.org/wikipedia/en/5/51/Minecraft_cover.png"><p>Explore, build, survive.</p><a href="https://www.minecraft.net" target="_blank"><button class="linkbtn">Official Site</button></a></div>
+<div class="card"><h3>Fortnite</h3><img class="game-img" src="https://upload.wikimedia.org/wikipedia/en/thumb/0/09/Fortnite_Cover.jpg/220px-Fortnite_Cover.jpg"><p>Battle Royale!</p><a href="https://www.epicgames.com/fortnite" target="_blank"><button class="linkbtn">Official Site</button></a></div>
+</div>
+</div>
+
+<!-- ROBLOX NEWS -->
+<div id="robloxnews" class="tab">
+<h2>📰 Roblox News & Drama</h2>
+<div class="card"><h3>Age Check Chat Safety Update</h3><p>Roblox now requires age verification for chat. Safety measure for minors.</p></div>
+<div class="card"><h3>Roblox Banned in Egypt</h3><p>Egypt blocks Roblox due to safety concerns. Sparks global discussion.</p></div>
+</div>
+
+<!-- WEBSITE GAMES -->
+<div id="websitegames" class="tab">
+<h2>🕹️ Play Mini Games</h2>
+<div class="card"><h3>Cookie Clicker</h3><p>Click to earn points!</p><button class="linkbtn" id="cookie" style="font-size:40px;">🍪</button><p>Cookies: <span id="count">0</span></p></div>
+<div class="card"><h3>Number Guesser</h3><input type="number" id="guess" min="1" max="10"><button class="linkbtn" id="guessBtn">Guess</button><p id="guessResult"></p></div>
+<div class="card"><h3>Tic Tac Toe</h3><table id="ticTacToe"><tr><td data-pos="0"></td><td data-pos="1"></td><td data-pos="2"></td></tr>
+<tr><td data-pos="3"></td><td data-pos="4"></td><td data-pos="5"></td></tr>
+<tr><td data-pos="6"></td><td data-pos="7"></td><td data-pos="8"></td></tr></table>
+<p id="tttResult"></p><button class="linkbtn" id="resetTic">Reset</button></div>
+</div>
+
+<!-- MULTIPLAYER BOT GAMES -->
+<div id="multiplayergames" class="tab">
+<h2>🤖 Multiplayer Bot Games</h2>
+<div class="card"><h3>Tic-Tac-Toe vs Bot</h3><table id="ticTacToeBot"><tr><td data-pos="0"></td><td data-pos="1"></td><td data-pos="2"></td></tr><tr><td data-pos="3"></td><td data-pos="4"></td><td data-pos="5"></td></tr><tr><td data-pos="6"></td><td data-pos="7"></td><td data-pos="8"></td></tr></table>
+<p id="tttBotResult"></p><button class="linkbtn" id="resetTicBot">Reset</button></div>
+<div class="card"><h3>Rock-Paper-Scissors vs Bot</h3><button class="linkbtn rpsBtn" data-move="Rock">✊ Rock</button><button class="linkbtn rpsBtn" data-move="Paper">✋ Paper</button><button class="linkbtn rpsBtn" data-move="Scissors">✌️ Scissors</button><p id="rpsResult"></p></div>
+<div class="card"><h3>Dice Battle vs Bot</h3><button class="linkbtn" id="rollDiceBtn">Roll Dice 🎲</button><p id="diceResult"></p></div>
+</div>
+
+<!-- GROUP -->
+<div id="group" class="tab">
+<h2>🐱 CozyCat Games</h2>
+<div class="card"><a href="https://www.roblox.com/communities/942534114/CozyCat-Games#!/about" target="_blank"><button class="linkbtn">Join Roblox Group</button></a></div>
+</div>
+
+<!-- DISCORD -->
+<div id="discord" class="tab">
+<h2>💬 Discord Community</h2>
+<div class="card"><a href="https://discord.gg/bQPtmHDWn" target="_blank"><button class="linkbtn">Join Discord</button></a></div>
+</div>
+
+<!-- DONATE ROBUX -->
+<div id="donaterobux" class="tab">
+<h2>💎 Donate Robux ❤️</h2>
+<div class="card"><p class="highlight">🙏 Please donate some Robux! I can afford a better PC 💻</p>
+<a href="https://www.roblox.com/users/2559006606/inventory#!/game-passes" target="_blank"><button class="linkbtn">Donate Robux / Gamepasses</button></a></div>
+</div>
+
+<footer style="padding:20px;text-align:center;background:#111;">© 2026 Ultimate Gaming Hub Ultra</footer>
+
+<script>
+// Tabs
+function openTab(tabName){
+  document.querySelectorAll('.tab').forEach(tab=>tab.classList.remove('active'));
+  document.getElementById(tabName).classList.add('active');
+}
+
+// Cookie Clicker
+let count=0;
+document.getElementById('cookie').addEventListener('click',()=>{count++;document.getElementById('count').textContent=count;});
+
+// Number Guesser
+document.getElementById('guessBtn').addEventListener('click',()=>{
+  const num=Math.floor(Math.random()*10)+1;
+  const guess=parseInt(document.getElementById('guess').value);
+  document.getElementById('guessResult').textContent = guess===num ? `🎉 Correct! It was ${num}` : `❌ Wrong! It was ${num}`;
+});
+
+// Tic Tac Toe (player)
+let board=Array(9).fill(""); let turn="X";
+document.querySelectorAll("#ticTacToe td").forEach(cell=>{
+  cell.addEventListener('click',()=>{
+    const idx=parseInt(cell.dataset.pos);
+    if(board[idx]===""){board[idx]=turn;cell.textContent=turn;checkWinner();turn=turn==="X"?"O":"X";}
+  });
+});
+function checkWinner(){
+  const wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]]; let won=false;
+  wins.forEach(w=>{if(board[w[0]]!==""&&board[w[0]]===board[w[1]]&&board[w[1]]===board[w[2]]){document.getElementById('tttResult').textContent=`🎉 ${board[w[0]]} Wins!`; won=true;}});
+  if(!won && board.every(c=>c!=="")) document.getElementById('tttResult').textContent="🤝 Draw!";
+}
+document.getElementById('resetTic').addEventListener('click',()=>{board.fill("");document.querySelectorAll("#ticTacToe td").forEach(c=>c.textContent="");document.getElementById('tttResult').textContent="";turn="X";});
+
+// Multiplayer Bot Games
+let boardBot=Array(9).fill(""); let playerTurn="X";
+const cellsBot=document.querySelectorAll("#ticTacToeBot td");
+cellsBot.forEach(cell=>{cell.addEventListener('click',()=>{
+  const idx=parseInt(cell.dataset.pos);
+  if(boardBot[idx]==="" && playerTurn==="X"){boardBot[idx]="X";cell.textContent="X";checkWinnerBot();playerTurn="O";setTimeout(botMove,300);}
+})});
+function botMove(){let empty=[];boardBot.forEach((c,i)=>{if(c==="") empty.push(i);});if(empty.length>0){const choice=empty[Math.floor(Math.random()*empty.length)];boardBot[choice]="O";cellsBot[choice].textContent="O";checkWinnerBot();playerTurn="X";}}
+function checkWinnerBot(){const wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];let won=false;wins.forEach(w=>{if(boardBot[w[0]]!==""&&boardBot[w[0]]===boardBot[w[1]]&&boardBot[w[1]]===boardBot[w[2]]){document.getElementById('tttBotResult').textContent=`🎉 ${boardBot[w[0]]} Wins!`;won=true;}});if(!won && boardBot.every(c=>c!=="")) document.getElementById('tttBotResult').textContent="🤝 Draw!";}
+document.getElementById('resetTicBot').addEventListener('click',()=>{boardBot.fill("");cellsBot.forEach(c=>c.textContent="");document.getElementById('tttBotResult').textContent="";playerTurn="X";});
+
+// Rock-Paper-Scissors vs Bot
+document.querySelectorAll(".rpsBtn").forEach(btn=>btn.addEventListener('click',()=>{
+  const player=btn.dataset.move; const moves=["Rock","Paper","Scissors"]; const bot=moves[Math.floor(Math.random()*3)];
+  if(player===bot) document.getElementById('rpsResult').textContent=`🤝 Draw! Bot chose ${bot}`;
+  else if((player==="Rock"&&bot==="Scissors")||(player==="Paper"&&bot==="Rock")||(player==="Scissors"&&bot==="Paper")) document.getElementById('rpsResult').textContent=`🎉 You Win! Bot chose ${bot}`;
+  else document.getElementById('rpsResult').textContent=`❌ You Lose! Bot chose ${bot}`;
+}));
+
+// Dice Battle
+document.getElementById('rollDiceBtn').addEventListener('click',()=>{
+  const playerRoll=Math.floor(Math.random()*6)+1;
+  const botRoll=Math.floor(Math.random()*6)+1;
+  document.getElementById('diceResult').textContent = playerRoll>botRoll ? `🎉 You rolled ${playerRoll}, Bot ${botRoll}. You win!` : playerRoll<botRoll ? `❌ You rolled ${playerRoll}, Bot ${botRoll}. You lose!` : `🤝 Both rolled ${playerRoll}. Draw!`;
+});
+</script>
+</body>
+</html>
